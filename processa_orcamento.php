@@ -2,7 +2,7 @@
 $servidor = "localhost";
 $usuario = "root";
 $senha = "";
-$banco = "ludotech";
+$banco = "ludoutech";
 
 $conn = new mysqli($servidor, $usuario, $senha, $banco);
 
